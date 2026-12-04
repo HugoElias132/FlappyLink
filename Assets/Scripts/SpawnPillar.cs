@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 
 public class SpawnPillar : MonoBehaviour
@@ -20,6 +19,7 @@ public class SpawnPillar : MonoBehaviour
 
     private void CreatePillar()
     {
-        Instantiate(PillarPrefab, transform.position, transform.rotation);
+        Vector3 calculatedOffset = new Vector3(0f, Random.Range(-2f, 2f), 0f);
+        Instantiate(PillarPrefab, transform.position + calculatedOffset, transform.rotation);
     }
 }
