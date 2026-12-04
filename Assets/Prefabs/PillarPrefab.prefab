@@ -120,6 +120,7 @@ GameObject:
   - component: {fileID: 8573259941834149967}
   - component: {fileID: 6672916917125283779}
   - component: {fileID: 8691819210849592049}
+  - component: {fileID: 9143019364839025213}
   m_Layer: 0
   m_Name: TopPillar
   m_TagString: Untagged
@@ -247,6 +248,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.6368085, y: 6.1649847}
   m_EdgeRadius: 0
+--- !u!114 &9143019364839025213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4628737053226244782}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e3d5c016254d774ca5f724e68e70b37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::endTrigger
 --- !u!1 &7414276281052195186
 GameObject:
   m_ObjectHideFlags: 0
@@ -349,6 +362,7 @@ GameObject:
   - component: {fileID: 2502404945312835078}
   - component: {fileID: 151923925246213273}
   - component: {fileID: 4414912136045332426}
+  - component: {fileID: 3188641696044656814}
   m_Layer: 0
   m_Name: BottomPillar
   m_TagString: Untagged
@@ -476,3 +490,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.6272644, y: 6.0440726}
   m_EdgeRadius: 0
+--- !u!114 &3188641696044656814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7583593795648561379}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e3d5c016254d774ca5f724e68e70b37, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::endTrigger
