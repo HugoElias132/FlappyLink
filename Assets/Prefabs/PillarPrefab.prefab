@@ -48,6 +48,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PillarMove
   moveSpeed: 2.5
+  destroy: -11
 --- !u!1 &4628737053226244782
 GameObject:
   m_ObjectHideFlags: 0

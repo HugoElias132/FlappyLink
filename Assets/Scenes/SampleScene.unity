@@ -298,7 +298,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 204446575bc78d746a2efb31236fa199, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlyingScript
-  saut: 5
+  saut: 4
 --- !u!1 &282151271
 GameObject:
   m_ObjectHideFlags: 0

@@ -3,7 +3,7 @@ using UnityEngine;
 public class PillarMove : MonoBehaviour
 {
     public float moveSpeed = 5f;
-    public float destroy = -15f;
+    public float destroy = -10f;
     
     void Update()
     {
